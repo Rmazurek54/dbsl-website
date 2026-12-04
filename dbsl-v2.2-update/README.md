@@ -1,0 +1,2 @@
+# DBSL website — 2.2
+Open index.html after extracting the full preview ZIP. For GitHub, upload the contents of the update ZIP into the repository root; do not upload the ZIP itself. Preserve assets/ and CNAME. No DNS or Pages settings changes needed. Current roster is 2026; revise board.html for the January 1, 2027 transition. Only approved public documents belong in documents/. Update CHANGELOG.md with future revisions. Existing contact remains dbsl.adm@gmail.com until an official public-facing address is confirmed.
